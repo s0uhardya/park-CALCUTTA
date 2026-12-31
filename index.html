@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+    <title>park-CALCUTTA</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a class="brand" href="#home">
+
+            <span class="brand-mark">P</span>
+
+            <span>park-<strong>CALCUTTA</strong></span>
+
+        </a>
+
+        <nav aria-label="Main navigation">
+
+            <a href="#find-parking">Find parking</a>
+
+            <a href="#bookings">My reservations</a>
+
+            <button
+                class="button button-outline"
+                id="accountButton"
+                type="button">
+
+                Sign in ↗
+
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main id="home">
+
+        <!-- Homepage -->
+
+        <section class="hero">
+
+            <div class="hero-inner">
+
+                <div class="hero-copy">
+
+                    <p class="eyebrow">
+
+                        <span class="dot"></span>
+
+                        KOLKATA PARKING PROJECT
+
+                    </p>
+
+                    <h1>
+
+                        Find your spot.<br>
+
+                        <span>Enjoy your city.</span>
+
+                    </h1>
+
+                    <p>
+
+                        Plan your parking before you arrive.
+                        Search by destination, choose your vehicle
+                        and reserve a suitable parking space.
+
+                    </p>
+
+                    <a
+                        class="button button-primary"
+                        href="#find-parking">
+
+                        Find parking ↓
+
+                    </a>
+
+                </div>
+
+
+                <!-- Google Maps Connection -->
+
+                <a
+                    class="hero-visual"
+                    href="https://www.google.com/maps/search/?api=1&amp;query=Parking+in+Kolkata"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Find parking in Kolkata on Google Maps">
+
+                    <div class="road road-one"></div>
+
+                    <div class="road road-two"></div>
+
+                    <div class="road road-three"></div>
+
+                    <div class="map-block block-one"></div>
+
+                    <div class="map-block block-two"></div>
+
+                    <div class="map-block block-three"></div>
+
+                    <div class="route-line"></div>
+
+                    <div class="map-pin pin-one">P</div>
+
+                    <div class="map-pin pin-two">P</div>
+
+                    <div class="destination-pin">●</div>
+
+                    <div class="visual-card">
+
+                        <span class="visual-icon">P</span>
+
+                        <div>
+
+                            <strong>Explore Google Maps</strong>
+
+                            <small>Find parking in Kolkata.</small>
+
+                        </div>
+
+                    </div>
+
+                    <span class="map-caption">
+
+                        Click to open Google Maps ↗
+
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Parking search section -->
+
+        <section
+            class="container finder"
+            id="find-parking">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="eyebrow dark">
+
+                        PARKING SEARCH
+
+                    </p>
+
+                    <h2>Where are you headed?</h2>
+
+                    <p>
+
+                        Enter your destination and preferred
+                        parking window.
+
+                    </p>
+
+                </div>
+
+                <span class="status-pill">
+
+                    <span class="dot"></span>
+
+                    Demo mode
+
+                </span>
+
+            </div>
+
+
+            <div class="search-card">
+
+                <div
+                    class="notice"
+                    id="accountNotice">
+
+                    <span class="notice-icon">i</span>
+
+                    <p>
+
+                        Sign in with the demo account to search
+                        and reserve parking.
+                        No real personal details are required.
+
+                    </p>
+
+                    <button
+                        class="text-button"
+                        id="openSignIn"
+                        type="button">
+
+                        Sign in →
+
+                    </button>
+
+                </div>
+
+
+                <form id="parkingForm">
+
+                    <div class="form-grid">
+
+
+                        <!-- Destination -->
+
+                        <div class="field field-destination">
+
+                            <label for="destination">
+
+                                Destination in Kolkata
+
+                            </label>
+
+                            <input
+                                id="destination"
+                                type="text"
+                                placeholder="e.g. Gariahat, Park Street"
+                                autocomplete="off"
+                                maxlength="100"
+                                list="destinations"
+                                required
+                            >
+
+                            <datalist id="destinations">
+
+                                <option value="Gariahat"></option>
+
+                                <option value="Park Street"></option>
+
+                                <option value="Esplanade"></option>
+
+                                <option value="New Market"></option>
+
+                                <option value="Karunamoyee"></option>
+
+                                <option value="Behala"></option>
+
+                                <option value="Jadavpur"></option>
+
+                                <option value="Tollygunge"></option>
+
+                                <option value="Dum Dum"></option>
+
+                            </datalist>
+
+                            <small>
+
+                                Enter where you want to park,
+                                not your current location.
+
+                            </small>
+
+                        </div>
+
+
+                        <!-- Vehicle type -->
+
+                        <fieldset class="field vehicle-field">
+
+                            <legend>Vehicle type</legend>
+
+                            <div class="vehicle-options">
+
+                                <label>
+
+                                    <input
+                                        type="radio"
+                                        name="vehicle"
+                                        value="Two-wheeler"
+                                        required
+                                    >
+
+                                    <span>Two-wheeler</span>
+
+                                </label>
+
+                                <label>
+
+                                    <input
+                                        type="radio"
+                                        name="vehicle"
+                                        value="Four-wheeler"
+                                        checked
+                                    >
+
+                                    <span>Four-wheeler</span>
+
+                                </label>
+
+                            </div>
+
+                        </fieldset>
+
+
+                        <!-- Parking date -->
+
+                        <div class="field">
+
+                            <label for="parkingDate">
+
+                                Parking date
+
+                            </label>
+
+                            <input
+                                type="date"
+                                id="parkingDate"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- Starting time -->
+
+                        <div class="field">
+
+                            <label for="startTime">
+
+                                From
+
+                            </label>
+
+                            <input
+                                type="time"
+                                id="startTime"
+                                value="15:00"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- Ending time -->
+
+                        <div class="field">
+
+                            <label for="endTime">
+
+                                Until
+
+                            </label>
+
+                            <input
+                                type="time"
+                                id="endTime"
+                                value="17:00"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- Parking preference -->
+
+                        <div class="field">
+
+                            <label for="parkingType">
+
+                                Parking preference
+
+                            </label>
+
+                            <select id="parkingType">
+
+                                <option value="all">
+
+                                    Free and paid parking
+
+                                </option>
+
+                                <option value="free">
+
+                                    Free parking only
+
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="search-footer">
+
+                        <p>
+
+                            <span class="small-lock">✓</span>
+
+                            Production scope:
+                            officially authorized parking only.
+
+                        </p>
+
+                        <button
+                            class="button button-primary"
+                            type="submit">
+
+                            Search parking →
+
+                        </button>
+
+                    </div>
+
+                    <p
+                        class="error"
+                        id="searchError"
+                        role="alert">
+
+                    </p>
+
+                </form>
+
+            </div>
+
+
+            <!-- Prototype notice -->
+
+            <div class="info-strip">
+
+                <strong>Prototype notice</strong>
+
+                <span>
+
+                    Parking records are retrieved from the MySQL
+                    test database. These are fictional test records,
+                    not verified KMC parking locations or real-time
+                    parking availability.
+
+                </span>
+
+            </div>
+
+
+            <!-- Parking results from Flask API -->
+
+            <section
+                id="results"
+                class="results-section"
+                hidden>
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <h2 id="resultsTitle">
+
+                            Parking options
+
+                        </h2>
+
+                        <p id="resultsDescription"></p>
+
+                    </div>
+
+                    <span
+                        id="resultsCount"
+                        class="status-pill">
+
+                    </span>
+
+                </div>
+
+                <div
+                    id="parkingResults"
+                    class="results-grid"
+                    aria-live="polite">
+
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <!-- Reservation section -->
+
+        <section
+            class="container bookings-section"
+            id="bookings">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="eyebrow dark">
+
+                        YOUR PARKING
+
+                    </p>
+
+                    <h2>My reservations</h2>
+
+                    <p>
+
+                        View and manage your demo reservations.
+
+                    </p>
+
+                </div>
+
+                <span class="status-pill">
+
+                    Session only
+
+                </span>
+
+            </div>
+
+            <div
+                id="bookingList"
+                class="booking-list"
+                aria-live="polite">
+
+                <div class="empty-state">
+
+                    <span class="empty-icon">P</span>
+
+                    <strong>No reservations yet</strong>
+
+                    <p>
+
+                        Your parking reservations will appear here.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- How it works -->
+
+        <section class="container about-section">
+
+            <h2>How it works</h2>
+
+            <div class="steps">
+
+                <article>
+
+                    <span class="step-icon">1</span>
+
+                    <h3>Choose a destination</h3>
+
+                    <p>
+
+                        Search the area where you need to park.
+
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <span class="step-icon">2</span>
+
+                    <h3>Pick a time</h3>
+
+                    <p>
+
+                        Choose your vehicle type and parking duration.
+
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <span class="step-icon">3</span>
+
+                    <h3>Reserve a space</h3>
+
+                    <p>
+
+                        Try a simulated parking reservation.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Website footer -->
+
+    <footer>
+
+        <a
+            class="brand footer-brand"
+            href="#home">
+
+            <span class="brand-mark">P</span>
+
+            <span>park-<strong>CALCUTTA</strong></span>
+
+        </a>
+
+        <p>Souhardya Sen.</p>
+
+    </footer>
+
+
+    <!-- Sign-in and registration dialog -->
+
+    <dialog
+        id="signInDialog"
+        aria-labelledby="signInTitle">
+
+        <button
+            class="close-button"
+            id="closeDialog"
+            type="button"
+            aria-label="Close sign-in">
+
+            ×
+
+        </button>
+
+        <span class="brand-mark dialog-mark">P</span>
+
+        <h2 id="signInTitle">
+
+            Welcome to park-CALCUTTA
+
+        </h2>
+
+
+        <!-- Login form -->
+
+        <form
+            id="signInForm"
+            method="post">
+
+            <label for="loginEmail">
+
+                Email address
+
+            </label>
+
+            <input
+                id="loginEmail"
+                type="email"
+                maxlength="100"
+                autocomplete="email"
+                required
+            >
+
+            <label for="loginPassword">
+
+                Password
+
+            </label>
+
+            <input
+                id="loginPassword"
+                type="password"
+                maxlength="128"
+                autocomplete="current-password"
+                required
+            >
+
+            <button
+                class="button button-primary full-width"
+                type="submit">
+
+                Sign in
+
+            </button>
+
+            <p>
+
+                Don't have an account?
+
+                <button
+                    class="text-button"
+                    id="showRegister"
+                    type="button">
+
+                    Create account
+
+                </button>
+
+            </p>
+
+        </form>
+
+
+        <!-- Registration form -->
+
+        <form
+            id="registerForm"
+            method="post"
+            hidden>
+
+            <label for="registerName">
+
+                Full name
+
+            </label>
+
+            <input
+                id="registerName"
+                type="text"
+                maxlength="100"
+                autocomplete="name"
+                required
+            >
+
+            <label for="registerEmail">
+
+                Email address
+
+            </label>
+
+            <input
+                id="registerEmail"
+                type="email"
+                maxlength="100"
+                autocomplete="email"
+                required
+            >
+
+            <label for="registerPhone">
+
+                Phone number
+
+            </label>
+
+            <input
+                id="registerPhone"
+                type="tel"
+                pattern="[0-9]{10}"
+                maxlength="10"
+                inputmode="numeric"
+                autocomplete="tel-national"
+                placeholder="10-digit mobile number"
+                required
+            >
+
+            <label for="registerPassword">
+
+                Password
+
+            </label>
+
+            <input
+                id="registerPassword"
+                type="password"
+                minlength="15"
+                maxlength="128"
+                autocomplete="new-password"
+                placeholder="Minimum 15 characters"
+                required
+            >
+
+            <label for="confirmPassword">
+
+                Confirm password
+
+            </label>
+
+            <input
+                id="confirmPassword"
+                type="password"
+                minlength="15"
+                maxlength="128"
+                autocomplete="new-password"
+                required
+            >
+
+            <button
+                class="button button-primary full-width"
+                type="submit">
+
+                Create account
+
+            </button>
+
+            <p>
+
+                Already have an account?
+
+                <button
+                    class="text-button"
+                    id="showLogin"
+                    type="button">
+
+                    Sign in
+
+                </button>
+
+            </p>
+
+        </form>
+
+        <p
+            id="authMessage"
+            role="status">
+
+        </p>
+
+        <small class="dialog-note">
+
+            Your password is stored as a secure hash.
+
+        </small>
+
+    </dialog>
+
+
+    <!-- JavaScript connection -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
