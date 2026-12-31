@@ -28,13 +28,17 @@ app.config.update(
 # Protect authentication requests
 @app.before_request
 def protect_requests():
+    allowed_origins = [
+        "http://127.0.0.1:5001",
+        "https://park-calcutta-production.up.railway.app"
+    ]
+
     if request.method == "POST":
-        if request.headers.get("Origin") != "http://127.0.0.1:5001":
+        if request.headers.get("Origin") not in allowed_origins:
             return jsonify({
                 "status": "error",
                 "message": "Invalid request origin."
             }), 403
-
 
 # MySQL database connection
 def get_db():
